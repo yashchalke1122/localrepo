@@ -1,3 +1,9 @@
 p {
     color: blue;
 }
+p {
+    font-size: 16px;
+}
+p {
+    font-family: Arial, sans-serif;
+}
